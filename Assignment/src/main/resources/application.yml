@@ -1,3 +1,6 @@
 spring:
   application:
     name: Assignment
+  config:
+    import: classpath:database.yml
+
